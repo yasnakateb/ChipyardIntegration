@@ -1,3 +1,5 @@
+
+
 # Chipyard Integration
  
 
@@ -230,7 +232,7 @@ You now have `rows` and `columns` in `Takhol.scala` that you can use them as you
    #!/bin/bash
    
    if [ -z "$1" ]; then
-     echo "Usage: sh file.sh <filename.c>"
+     echo "Usage: ./run.sh <filename.c>"
      exit 1
    fi
    
